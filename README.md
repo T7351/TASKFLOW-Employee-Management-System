@@ -1,16 +1,38 @@
-# TASKFLOW - Employee Management System
+# 🚀 TaskFlow – Employee Task Management System
 
-## 📌 Overview
-A role-based task management system with admin and employee dashboards.
+A role-based employee task management dashboard built with React.  
+TaskFlow enables admins and employees to manage tasks efficiently with real-time UI updates and persistent authentication.
 
-## 🛠 Tech Stack
-React, JavaScript, Tailwind CSS, LocalStorage
+---
+
+## 🔗 Live Demo 
+
+---
 
 ## ✨ Features
-- Admin assigns tasks
-- Employee updates status
-- Persistent login (Remember me)
 
-## 🔗 Live Demo
+- 🔐 Role-based Authentication (Admin & Employee)
+- 📋 Task Lifecycle Management
+  - New → Active → Completed / Failed
+- ⚡ Real-time UI updates using Context API
+- 💾 Persistent Login (Remember Me)
+  - localStorage & sessionStorage
+- 📊 Dynamic Task Count Dashboard
+- 🎯 Clean and responsive UI (Tailwind CSS)
+- 🔄 State-driven architecture (no page reloads)
+
+---
+
+## 🧠 Tech Stack
+
+- **Frontend:**  React.js
+- **State Management:**  Context API
+- **Styling:**  Tailwind CSS
+- **Routing:**  React Router
+- **Storage:**  localStorage / sessionStorage
+
+---
+
+
 
 
